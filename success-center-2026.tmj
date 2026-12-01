@@ -780,7 +780,7 @@
          "name":"walls-bg-front",
          "opacity":1,
          "type":"tilelayer",
-         "visible":false,
+         "visible":true,
          "width":64,
          "x":0,
          "y":0
@@ -1677,7 +1677,7 @@
         {
          "columns":73,
          "firstgid":4807,
-         "image":"tilesets\/sc-admin-building.png",
+         "image":"tilesets\/sc-admin-building-winter.png",
          "imageheight":1024,
          "imagewidth":2336,
          "margin":0,
@@ -1716,7 +1716,7 @@
         {
          "columns":50,
          "firstgid":8070,
-         "image":"tilesets\/sc-parent-building.png",
+         "image":"tilesets\/sc-parent-building-winter.png",
          "imageheight":1056,
          "imagewidth":1600,
          "margin":0,
