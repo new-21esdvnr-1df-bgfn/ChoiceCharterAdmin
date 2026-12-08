@@ -828,7 +828,7 @@
                          "value":"Staff Meeting"
                         }, 
                         {
-                         "name":"openWebiste",
+                         "name":"openWebsite",
                          "type":"string",
                          "value":"https:\/\/www.youtube.com\/"
                         }],
