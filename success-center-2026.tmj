@@ -806,6 +806,33 @@
                  "width":288,
                  "x":784,
                  "y":433
+                }, 
+                {
+                 "height":512,
+                 "id":2,
+                 "name":"bbb-test",
+                 "properties":[
+                        {
+                         "name":"bbbMeeting",
+                         "type":"string",
+                         "value":"test-area"
+                        }, 
+                        {
+                         "name":"bbbMeetingAdminTag",
+                         "type":"string",
+                         "value":"teacher"
+                        }, 
+                        {
+                         "name":"meetingName",
+                         "type":"string",
+                         "value":"Staff Meeting"
+                        }],
+                 "rotation":0,
+                 "type":"area",
+                 "visible":true,
+                 "width":352,
+                 "x":1600,
+                 "y":576
                 }],
          "opacity":1,
          "type":"objectgroup",
@@ -1510,7 +1537,7 @@
          "y":0
         }],
  "nextlayerid":22,
- "nextobjectid":2,
+ "nextobjectid":3,
  "orientation":"orthogonal",
  "properties":[
         {
