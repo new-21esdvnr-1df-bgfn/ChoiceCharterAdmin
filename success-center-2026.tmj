@@ -815,17 +815,7 @@
                         {
                          "name":"bbbMeeting",
                          "type":"string",
-                         "value":"test-area"
-                        }, 
-                        {
-                         "name":"bbbMeetingAdminTag",
-                         "type":"string",
-                         "value":"teacher"
-                        }, 
-                        {
-                         "name":"meetingName",
-                         "type":"string",
-                         "value":"Staff Meeting"
+                         "value":"1"
                         }, 
                         {
                          "name":"openWebsite",
