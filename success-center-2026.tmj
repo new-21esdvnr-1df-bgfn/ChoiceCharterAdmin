@@ -826,6 +826,11 @@
                          "name":"meetingName",
                          "type":"string",
                          "value":"Staff Meeting"
+                        }, 
+                        {
+                         "name":"openWebiste",
+                         "type":"string",
+                         "value":"https:\/\/www.youtube.com\/"
                         }],
                  "rotation":0,
                  "type":"area",
