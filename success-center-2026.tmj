@@ -815,12 +815,17 @@
                         {
                          "name":"bbbMeeting",
                          "type":"string",
-                         "value":"1"
+                         "value":"staff-test"
                         }, 
                         {
-                         "name":"openWebsite",
+                         "name":"bbbMeetingAdminTag",
                          "type":"string",
-                         "value":"https:\/\/www.youtube.com\/"
+                         "value":"teacher"
+                        }, 
+                        {
+                         "name":"meetingName",
+                         "type":"string",
+                         "value":"Staff Meetig"
                         }],
                  "rotation":0,
                  "type":"area",
