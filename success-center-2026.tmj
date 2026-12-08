@@ -808,7 +808,7 @@
                  "y":433
                 }, 
                 {
-                 "height":512,
+                 "height":32,
                  "id":2,
                  "name":"bbb-test",
                  "properties":[
@@ -830,9 +830,36 @@
                  "rotation":0,
                  "type":"area",
                  "visible":true,
+                 "width":192,
+                 "x":1856,
+                 "y":0
+                }, 
+                {
+                 "height":512,
+                 "id":3,
+                 "name":"greenlight-test",
+                 "properties":[
+                        {
+                         "name":"openWebsite",
+                         "type":"string",
+                         "value":"https:\/\/ccschool.trial.bbbhost.cloud\/rooms\/irg-php-pmi-r4n\/join"
+                        }, 
+                        {
+                         "name":"openWebsitePolicy",
+                         "type":"string",
+                         "value":"camera; microphone; display-capture; fullscreen"
+                        }, 
+                        {
+                         "name":"silent",
+                         "type":"bool",
+                         "value":true
+                        }],
+                 "rotation":0,
+                 "type":"area",
+                 "visible":true,
                  "width":352,
                  "x":1600,
-                 "y":576
+                 "y":544
                 }],
          "opacity":1,
          "type":"objectgroup",
@@ -1537,7 +1564,7 @@
          "y":0
         }],
  "nextlayerid":22,
- "nextobjectid":3,
+ "nextobjectid":4,
  "orientation":"orthogonal",
  "properties":[
         {
