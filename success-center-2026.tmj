@@ -808,7 +808,7 @@
                  "y":433
                 }, 
                 {
-                 "height":32,
+                 "height":544,
                  "id":2,
                  "name":"bbb-test",
                  "properties":[
@@ -830,12 +830,12 @@
                  "rotation":0,
                  "type":"area",
                  "visible":true,
-                 "width":192,
-                 "x":1856,
-                 "y":0
+                 "width":320,
+                 "x":1632,
+                 "y":544
                 }, 
                 {
-                 "height":512,
+                 "height":96,
                  "id":3,
                  "name":"greenlight-test",
                  "properties":[
@@ -858,8 +858,8 @@
                  "type":"area",
                  "visible":true,
                  "width":352,
-                 "x":1600,
-                 "y":544
+                 "x":1696,
+                 "y":0
                 }],
          "opacity":1,
          "type":"objectgroup",
